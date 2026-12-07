@@ -1,19 +1,19 @@
 """One Line, No Mercy: Roast Your Codebase.
 
-Writes a single roast line (one sentence, 100 characters) to
+Writes a single roast line (one sentence, 126 characters) to
 /output/entry.txt. Deterministic: no input, no network, no randomness,
 no clock. The line is a fixed string chosen for the judge's brief:
-a specific, recognizable mess (a 2019 "temporary" fix still running
-production) with a sharp turn (it is now older than the interns
-maintaining it).
+a specific, recognizable mess (a "temporary fix, remove before launch"
+comment that survived the 2019 launch) with a sharp turn (the function
+under it now processes every payment).
 """
 
 import os
 from pathlib import Path
 
 ROAST = (
-    "The 2019 'temporary' fix is now older than the interns "
-    "maintaining it, and it still runs production."
+    "The comment says 'temporary fix, remove before launch', the launch "
+    "was in 2019, and that function now processes every payment."
 )
 
 
